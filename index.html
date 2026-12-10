@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Offline Tourist Storyteller</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="stories.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <main>
+        <header>
+            <p class="region">Coastal Karnataka</p>
+
+            <h1>Offline Tourist Storyteller</h1>
+
+            <p>Explore three places along the Arabian Sea.</p>
+        </header>
+
+        <label for="destination">
+            Choose a destination
+        </label>
+
+        <select id="destination"></select>
+
+        <article>
+
+            <div class="banner">
+                <h2 id="place"></h2>
+            </div>
+
+            <div class="reader">
+
+                <p id="story"></p>
+
+                <button id="listen" type="button">
+                    Listen to story
+                </button>
+
+                <button id="stop" type="button" disabled>
+                    Stop
+                </button>
+
+                <p id="status" role="status"></p>
+
+            </div>
+
+        </article>
+
+    </main>
+
+</body>
+</html>
